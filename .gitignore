@@ -1,0 +1,39 @@
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Vector Database
+vector_db/
+*.chroma
+
+# Documents (user-specific - keep example docs)
+# documents/*.pdf
+# documents/*.docx
+documents/example_*.txt
+documents/user_*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
